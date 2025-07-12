@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>Reaction Tester</title>
+        <style>
+            #shape{ 
+                width: 200px;
+                height: 200px;
+                background-color: red;
+            }
+            #shape:hover {
+                cursor: pointer;
+            }
+            </style>
+            </head>
+            <body>
+                <p>Your Time: <span id="timeTaken"></span></p>
+                <div id="shape"></div>
+                <script type= "text/javascript">
+                    var start  = new Date().getTime();
+                    document.getElementByID("shape").onclick = function(){
+                       var end = new Date().getTime();
+                       var timeTaken = (end - start) / 1000;
+    
+                        document.getElementById("shape").style.display = "none";
+                    }
+                    </script>
+                    </body>
+
+</html>

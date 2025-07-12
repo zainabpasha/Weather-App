@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <title>Javascript</title>
+        
+        <style>
+            #tweetDiv h4{
+                color : blue;
+                font-family: calibri;
+                background-color: yellow;
+            }
+            </style>
+    </head>
+    <body>
+        <div id="tweetDiv">
+        </div>
+        <script>
+        
+            var tweets = ["Uh tuts","Hello World","Hello from JSA","I Love myself", "I Love my Mother"];
+            var i = 0;
+            var tweetString = "";
+            while (i < tweets.length) {
+                tweetString = tweetString + "<h4>" + tweets[i]; +"</p>";
+                    i++;
+                }
+                document.getElementByID("tweetDiv").innerHTML = tweetString;
+                </script>
+                </body>
+            
