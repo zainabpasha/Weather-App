@@ -1,28 +1,42 @@
 <html>
-    <head>
-        <title>Javascript</title>
-        
-        <style>
-            #tweetDiv h4{
-                color : blue;
-                font-family: calibri;
-                background-color: yellow;
+<head>
+    <title>Javascript</title>
+    <style>
+        #tweetDiv h4 {
+            color: blue;
+            font-family: calibri;
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+
+    <p>What is your Fav Web language?</p>
+    <input type="text" id="inputVal">
+    <button id="Btn">Check</button>
+
+    <div id="tweetDiv"></div>
+
+    <script type="text/javascript">
+        document.getElementById("Btn").onclick = function () {
+            var favlanguage = "php";
+            var enteredlanguage = document.getElementById("inputVal").value;
+            if (favlanguage === enteredlanguage) {
+                alert("You Got it");
+            } else {
+                alert("Nope, Try again");
             }
-            </style>
-    </head>
-    <body>
-        <div id="tweetDiv">
-        </div>
-        <script>
-        
-            var tweets = ["Uh tuts","Hello World","Hello from JSA","I Love myself", "I Love my Mother"];
-            var i = 0;
-            var tweetString = "";
-            while (i < tweets.length) {
-                tweetString = tweetString + "<h4>" + tweets[i]; +"</p>";
-                    i++;
-                }
-                document.getElementByID("tweetDiv").innerHTML = tweetString;
-                </script>
-                </body>
-            
+        };
+
+        var tweets = ["Uh tuts", "Hello World", "Hello from JSA", "I Love myself", "I Love my Mother"];
+        var i = 0;
+        var tweetString = "";
+        while (i < tweets.length) {
+            tweetString = tweetString + "<h4>" + tweets[i] + "</h4>";
+            i++;
+        }
+        document.getElementById("tweetDiv").innerHTML = tweetString;
+    </script>
+
+</body>
+</html>

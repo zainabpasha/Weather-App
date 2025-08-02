@@ -1,0 +1,46 @@
+<html>
+    <head>
+        <title>Javascript</title>
+    </head>
+        <body>
+            <p>How many finger i'm holding up?</p>
+            <input type="text" id="guessInput">
+            <button id="guess">guess</button>
+            <script>
+            document.getElementByID("guess").onclick=function(){
+                var randomNumber=Math.random();
+                randomNumber = Math.floor(randomNumber * 5);
+                var inputValue =
+    document.getElementById("guessInput").value;
+                if(randomNumber == inputValue){
+                    alert("You got it");
+                } else {
+                    alert("Nope, The number is" + randomNumber);
+                }
+            }
+</script>
+<html>
+    <head>
+        <title>Javascript</title>
+        <script type="text/javascript" src="jquery-3.1.0.min.js"></script>
+    <style>
+    </style>
+    </head>
+    <body>
+        <p id="text">This is sometext.</p>
+        <button id="hide">Hide</button>
+        <button id="show">show</button>
+        <script type="text/javascript">
+            $("#hide").click(function(){
+                $("#text").hide(1000);
+            }0;
+            $("#text").hide(1000);
+        });
+        $("#show").click(function(){
+            $("#text").fadeIn(1000);
+        });
+        </script>
+    </body>
+</html>
+
+       

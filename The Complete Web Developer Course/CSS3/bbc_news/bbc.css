@@ -1,0 +1,27 @@
+.first-section{
+    background-color: burlywood;
+    width: 50%;
+}
+#second-section{
+    background-color: deepskyblue;
+    width: 50%;
+    color: #FFF;
+}
+h1{
+    color:red;
+    font-size: 70px;
+}
+p{
+    
+    color:blue;
+    font-size: 30px;
+}
+
+.red{
+    color:red;
+    font-size:4opx;
+    font-family:calibri;
+}
+
+.underlined{
+    text-decoration: underline;
